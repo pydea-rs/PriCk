@@ -1,4 +1,7 @@
 .vscode
 *.html
 env
-__pycache__
+.env
+**pycache**
+*.db
+logs
